@@ -1,0 +1,21 @@
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/build/
+/coverage/
+
+# --- Add these for your Backend and ML folders ---
+# Python & ML Artifacts
+**/__pycache__/
+*.pyc
+venv/
+env/
+*.pt
+*.tflite
+*.engine
+pothole-ml/dataset/
+.env

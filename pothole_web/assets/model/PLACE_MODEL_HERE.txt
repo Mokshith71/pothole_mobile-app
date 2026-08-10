@@ -1,0 +1,8 @@
+Put your exported model here as: pothole.tflite
+
+Generate it with:
+    cd pothole-ml
+    python export_tflite.py --weights runs/pothole_yolov8/weights/best.pt
+
+Then copy the resulting .tflite file into this folder and rename it to
+pothole.tflite (referenced by pubspec.yaml and detection_service.dart).

@@ -1,0 +1,17 @@
+Add these permissions inside the <manifest> tag of
+android/app/src/main/AndroidManifest.xml (created when you run
+`flutter create` — see README.md):
+
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.INTERNET" />
+
+And inside <application>, if targeting Android 10+ and you want location
+updates while the app is backgrounded/minimized during a drive:
+
+<uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+
+(Background location requires additional Play Store justification if you
+ever publish this — for a college project running in the foreground during
+a test drive, the two ACCESS_*_LOCATION permissions above are enough.)
